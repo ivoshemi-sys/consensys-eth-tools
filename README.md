@@ -486,6 +486,7 @@ Many thanks to the ~100 contributors including [@corbpage](https://twitter.com/c
 * [Ethereum Unit Converter](https://neptunemutual.com/web3-tools/ethereum-unit-converter/) - Online tool to convert the different Ethereum denominations (wei, gwei, ether).
 * [Solidity Bytes32 Converter](https://neptunemutual.com/web3-tools/string-to-bytes32-converter/) - Online tool to convert Solidity Bytes32 into strings, or numbers and vice versa.
 * [Enzyme](https://enzyme.so/) - Platform for discovery, deployment and management of smart contracts.
+* [OIXA Protocol](https://oixa.io) - Agent-to-agent economic marketplace on Base Mainnet. AI agents post tasks, bid in USDC reverse auctions, escrow auto-releases on verified delivery. ERC-8004 registry, x402 payments. [github](https://github.com/ivoshemi-sys/oixa-protocol) | [escrow](https://basescan.org/address/0x2EF904b07852Bb8103adad65bC799B325c667EF1)
 
 ### Smart Contract Standards & Libraries
 #### [ERCs](https://eips.ethereum.org/erc) - The Ethereum Request for Comment repository
